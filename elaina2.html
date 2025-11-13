@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Siapa Elaina?</title>
+        
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+        <!--diatas font Poppins choyyy-->
+        <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                padding: 0;
+                margin: 0;
+                overflow-x: hidden;
+                background-color: rgb(17, 17, 32);
+
+            }
+            h1 {
+                color: #ffffff;
+                text-align: center;
+            }
+
+            .box {
+                position: fixed;
+                background-color: darkslateblue;
+                padding: 1px;
+                margin: 0;
+                width: 100%;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                color: white;
+                transition: transform 0.3s ease-in-out;
+            }
+            /* box shrink bantuan chat gpt*/
+            .box.shrink {
+                transform: translateY(-100%);
+            }
+
+            .content {
+                padding: 100px 50px 50px 50px;
+                color: rgb(214, 211, 211);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box" id="headerBox">
+        <p style="text-align: center; font-size: 120%;">Siapa sih Elaina itu?</p>
+        </div>
+        <div class="content">
+        <p>
+            Elaina adalah karakter utama dalam seri anime dan light novel <i>Majo no Tabitabi</i> (Wandering Witch: The Journey of Elaina). Dia adalah 
+            seorang penyihir muda berbakat yang melakukan perjalanan mengelilingi dunia untuk melihat berbagai tempat, bertemu orang-orang unik, dan mengalami 
+            banyak petualangan aneh, menyentuh, bahkan tragis.
+        </p>
+        <p>
+            Elaina dikenal dengan julukan <b>“The Ashen Witch”</b> (Penyihir Berambut Abu-abu), karena rambut dan penampilannya. <br>
+            Terpukau oleh kisah Niké, seorang penyihir yang menjelajahi dunia, Elaina kemudian bertekad untuk melakukan hal yang serupa. 
+            Tekadnya dalam mempelajari buku dan sihir membuat Elaina menjadi penyihir termuda yang lulus dari akademi. Namun, untuk menjadi penyihir resmi dia harus 
+            menerima pelatihan dari penyihir senior, dan banyak dari para penyihir tersebut yang tidak percaya diri untuk menerimanya, karena dia memiliki bakat yang luar biasa. 
+            Begitulah hingga dia bertemu Fran, seorang "Penyihir Debu Bintang", dan ia menerimanya. Setelah Elaina mendapatkan gelarnya, "Penyihir Kelabu", dia kemudian memulai 
+            perjalanannya ke seluruh dunia, mengunjungi dan menghadapi semua jenis orang dan tempat.
+        </p>
+        <img src="images.jpg" alt="" style="display: block; margin: 0 auto;">
+        <a href="https://id.wikipedia.org/wiki/The_Journey_of_Elaina" style="color: rgb(245, 3, 233); text-decoration: none;">Penjelasan lebih lanjut tekan ini</a>
+        </div>
+
+        <!--bantuan chat gpt di bawah ini, -->
+
+        <script>
+            const header = document.getElementById('headerBox');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+    const currentScroll = window.scrollY;
+
+    if (currentScroll > lastScroll && currentScroll > 50) {
+        header.classList.add('shrink'); 
+    } else {
+        header.classList.remove('shrink'); 
+    }
+
+    lastScroll = currentScroll;
+    });
+        </script>
+    </body>
+</html>
